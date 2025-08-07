@@ -14,6 +14,11 @@ import { DATA_PATHS } from './core/config.js';
 import { TokenWithRugCheck, CliOptions } from './types/index.js';
 import { displayBanner, displayWelcome, displayHelp } from './core/banner.js';
 
+if (process.argv.length <= 2) {
+  displayWelcome();
+  process.exit(0);
+}
+
 const program = new Command();
 
 // Initialize modules

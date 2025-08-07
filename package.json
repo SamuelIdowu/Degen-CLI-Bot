@@ -1,7 +1,7 @@
 {
   "name": "solana-cli-tool",
   "version": "1.0.0",
-  "description": "CLI tool for Solana token monitoring and rug pull detection",
+  "description": "CLI tool for Solana token monitoring and rug pull detection",   
   "main": "dist/index.js",
   "type": "module",
   "bin": {
